@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+    <title>FAKE Eye Chart</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Courier New", Courier, monospace;
+        margin: 0;
+      }
+
+      .chart-container {
+        padding: 20px;
+        width: 100%;
+        text-align: center;
+        display: grid;
+        grid-template-areas:
+          "text-line-1  line-number-1"
+          "text-line-2  line-number-2"
+          "text-line-3  line-number-3"
+          "text-line-4  line-number-4"
+          "text-line-5  line-number-5"
+          "text-line-6  line-number-6"
+          "text-line-7  line-number-7"
+          "text-line-8  line-number-8"
+          "text-line-9  line-number-9"
+          "text-line-10 line-number-10";
+        grid-template-columns: auto min-content;
+      }
+      .chart-line {
+        margin: 10px 0;
+        border-block-end: 2px black solid;
+        flex-grow: 1;
+      }
+      .chart-line span {
+        margin: 0 5px;
+        font-weight: bold;
+      }
+      .text-line {
+        grid-row-start: 1;
+        grid-row-end: -1;
+      }
+      .text-line-1 {
+        font-size: 152pt;
+        grid-area: text-line-1;
+      }
+      .text-line-2 {
+        font-size: 130pt;
+        grid-area: text-line-2;
+      }
+      .text-line-3 {
+        font-size: 108pt;
+        grid-area: text-line-3;
+      }
+      .text-line-4 {
+        font-size: 87pt;
+        grid-area: text-line-4;
+      }
+      .text-line-5 {
+        font-size: 65pt;
+        grid-area: text-line-5;
+      }
+      .text-line-6 {
+        font-size: 43pt;
+        grid-area: text-line-6;
+      }
+      .text-line-7 {
+        font-size: 33pt;
+        grid-area: text-line-7;
+      }
+      .text-line-8 {
+        font-size: 21pt;
+        grid-area: text-line-8;
+      }
+      .text-line-9 {
+        font-size: 15pt;
+        grid-area: text-line-9;
+      }
+      .text-line-10 {
+        font-size: 9pt;
+        grid-area: text-line-10;
+      }
+
+      .line-label {
+        font-size: 3rem;
+        align-self: center;
+        grid-row-start: 2;
+        grid-row-end: -1;
+      }
+      .line-label-1 {
+        grid-area: line-number-1;
+      }
+      .line-label-2 {
+        grid-area: line-number-2;
+      }
+      .line-label-3 {
+        grid-area: line-number-3;
+      }
+      .line-label-4 {
+        grid-area: line-number-4;
+      }
+      .line-label-5 {
+        grid-area: line-number-5;
+      }
+      .line-label-6 {
+        grid-area: line-number-6;
+      }
+      .line-label-7 {
+        grid-area: line-number-7;
+      }
+      .line-label-8 {
+        grid-area: line-number-8;
+      }
+      .line-label-9 {
+        grid-area: line-number-9;
+      }
+      .line-label-10 {
+        grid-area: line-number-10;
+      }
+      body.error {
+        text-align: center;
+        font-size: 9rem;
+        font-weight: bold;
+        color: red;
+      }
+      footer {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chart-container">
+      <div class="chart-line text-line text-line-1"><span></span></div>
+      <div class="line-label line-label-1">1</div>
+      <div class="chart-line text-line text-line-2">
+        <span></span><span></span>
+      </div>
+      <div class="line-label line-label-2">2</div>
+      <div class="chart-line text-line text-line-3">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-3">3</div>
+      <div class="chart-line text-line text-line-4">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-4">4</div>
+      <div class="chart-line text-line text-line-5">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-5">5</div>
+      <div class="chart-line text-line text-line-6">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span>
+      </div>
+      <div class="line-label line-label-6">6</div>
+      <div class="chart-line text-line text-line-7">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span><span></span>
+      </div>
+      <div class="line-label line-label-7">7</div>
+      <div class="chart-line text-line text-line-8">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-8">8</div>
+      <div class="chart-line text-line text-line-9">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-9">9</div>
+      <div class="chart-line text-line text-line-10">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="line-label line-label-10">10</div>
+    </div>
+    <footer>
+      This is not a real eye chart and is NOT meant to provide any medical info
+    </footer>
+    <script>
+      function getSpans() {
+        return Array.from(document.querySelectorAll(".chart-container span"));
+      }
+      function fill(letters) {
+        const spans = getSpans();
+        if (spans.length > letters.length) {
+          document.body.textContent = "Javascript error!";
+          document.body.classList.add("error");
+          console.log(
+            `Failed to fill, invalid letter count: Expected at least ${spans.length}, found ${letters.length}`
+          );
+          return;
+        }
+        for (let i = 0; i < spans.length; i++) {
+          spans[i].textContent = letters[i];
+        }
+      }
+      function randomChartLetters(length) {
+        const letters = [];
+        const validCharacters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        for (var i = 0; i < length; i++) {
+          letters.push(
+            validCharacters[Math.floor(Math.random() * validCharacters.length)]
+          );
+        }
+        return letters.join("");
+      }
+      function randomize() {
+        const pattern = randomChartLetters(getSpans().length);
+        fill(pattern);
+      }
+      randomize();
+    </script>
+  </body>
+</html>
