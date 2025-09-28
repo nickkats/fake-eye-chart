@@ -1,0 +1,1 @@
+This was made to help a friend determine if their vision is improving.  It is NOT a medical chart.
